@@ -1,0 +1,98 @@
+[
+    {
+        "order_id": "MO-20261102064222-3005",
+        "customer_email": "admin@manold.com",
+        "customer_name": "Admin",
+        "items": [
+            {
+                "product_id": "wide-leg-pantolon",
+                "name": "Kahve Pileli Chino Pantolon",
+                "quantity": 1,
+                "price": 1499.9
+            }
+        ],
+        "total": 59.9,
+        "tracking_code": "2C6D935D",
+        "created_at": "2026-11-02T06:42:22+00:00"
+    },
+    {
+        "order_id": "MO-20261102125103-D486",
+        "customer_email": "admin@manold.com",
+        "customer_name": "Admin",
+        "items": [
+            {
+                "product_id": "triko-hirka",
+                "name": "Camel Renk Vintage Örgü Hırka",
+                "quantity": 1,
+                "price": 1749.9
+            }
+        ],
+        "total": 59.9,
+        "tracking_code": "38053F4B",
+        "created_at": "2026-11-02T12:51:03+00:00"
+    },
+    {
+        "order_id": "MO-20261205110004-42BD",
+        "customer_email": "kashura964@gmail.com",
+        "customer_name": "LooksMaxxer",
+        "items": [
+            {
+                "product_id": "triko-hirka",
+                "name": "Camel Renk Vintage Örgü Hırka",
+                "quantity": 1,
+                "price": 1749.9
+            }
+        ],
+        "total": 59.9,
+        "tracking_code": "DD6BF6FA",
+        "created_at": "2026-12-05T11:00:04+00:00"
+    },
+    {
+        "order_id": "MO-20261207114648-D641",
+        "customer_email": "kashura964@gmail.com",
+        "customer_name": "LooksMaxxer",
+        "items": [
+            {
+                "product_id": "keten-gomlek",
+                "name": "Vintage Dokulu %100 Pamuk Gömlek",
+                "quantity": 1,
+                "price": 1299.9
+            }
+        ],
+        "total": 59.9,
+        "tracking_code": "62BA8D0B",
+        "created_at": "2026-12-07T11:46:48+00:00"
+    },
+    {
+        "order_id": "MO-20261207114658-36BF",
+        "customer_email": "kashura964@gmail.com",
+        "customer_name": "LooksMaxxer",
+        "items": [
+            {
+                "product_id": "keten-gomlek",
+                "name": "Vintage Dokulu %100 Pamuk Gömlek",
+                "quantity": 1,
+                "price": 1299.9
+            }
+        ],
+        "total": 59.9,
+        "tracking_code": "870AA5F6",
+        "created_at": "2026-12-07T11:46:58+00:00"
+    },
+    {
+        "order_id": "MO-20261207114705-C026",
+        "customer_email": "kashura964@gmail.com",
+        "customer_name": "LooksMaxxer",
+        "items": [
+            {
+                "product_id": "keten-gomlek",
+                "name": "Vintage Dokulu %100 Pamuk Gömlek",
+                "quantity": 1,
+                "price": 1299.9
+            }
+        ],
+        "total": 59.9,
+        "tracking_code": "557BFC6F",
+        "created_at": "2026-12-07T11:47:05+00:00"
+    }
+]
